@@ -7,6 +7,31 @@ https://www.w3schools.com/tags/att_input_type_checkbox.asp
 https://www.w3schools.com/jsref/prop_checkbox_checked.asp
 // document.getElementById("myCheck").checked = true;
 
+https://www.w3schools.com/js/js_htmldom_nodelist.asp
+// const myNodeList = document.querySelectorAll("p");
+
+https://www.w3schools.com/jsref/met_document_getelementsbyclassname.asp
+// var x = document.getElementsByClassName("example");
+
+https://www.w3schools.com/xml/dom_nodes_traverse.asp
+/*
+parser = new DOMParser();
+xmlDoc = parser.parseFromString(text,"text/xml");
+
+// documentElement always represents the root node
+x = xmlDoc.documentElement.childNodes;
+for (i = 0; i < x.length ;i++) {
+    txt += x[i].nodeName + ": " + x[i].childNodes[0].nodeValue + "<br>";
+}
+document.getElementById("demo").innerHTML = txt;
+*/
+
+https://www.w3schools.com/jsref/met_document_getelementsbytagname.asp
+/*
+  var x = document.getElementsByTagName("LI");
+  document.getElementById("demo").innerHTML = x[1].innerHTML;
+*/
+
 Thinks learned:
 // If use Form ID then you have to figure out which Input element you are using.
 toDoTextCell.innerHTML = document.getElementById("formToDoInput").elements[1].value ;
