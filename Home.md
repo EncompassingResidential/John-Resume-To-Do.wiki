@@ -1,5 +1,7 @@
 Welcome to the John-Resume-To-Do wiki!
 
+Got help from: https://www.w3docs.com/snippets/javascript/how-to-get-the-value-of-text-input-field-using-javascript.html
+
 Thinks learned:
 // If use Form ID then you have to figure out which Input element you are using.
 toDoTextCell.innerHTML = document.getElementById("formToDoInput").elements[1].value ;
