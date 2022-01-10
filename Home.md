@@ -1,6 +1,8 @@
 Welcome to the John-Resume-To-Do wiki!
 
-Got help from: https://www.w3docs.com/snippets/javascript/how-to-get-the-value-of-text-input-field-using-javascript.html
+Got help from: 
+https://www.w3docs.com/snippets/javascript/how-to-get-the-value-of-text-input-field-using-javascript.html
+https://www.w3schools.com/tags/att_input_type_checkbox.asp
 
 Thinks learned:
 // If use Form ID then you have to figure out which Input element you are using.
