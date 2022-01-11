@@ -10,6 +10,23 @@ https://www.w3schools.com/jsref/prop_checkbox_checked.asp
 // This shows simple example of how to get Checkbox value and it Worked
 https://www.javascripttutorial.net/javascript-dom/javascript-checkbox/
 
+// This code gets the Checkbox value correctly, agggghhh
+https://stackoverflow.com/questions/1543017/javascript-check-all-checkboxes-in-a-table-asp-net
+/*
+<table id="goofy">...</table>
+
+<a href="#" onclick="f(); return false;">Click me to check all boxes in table</a>
+
+// And JavaScript:
+
+function f() {
+    var inputs_in_table = document.getElementById("goofy").getElementsByTagName("input");
+    for(var i=0; i<inputs_in_table.length; i++) {
+        if(inputs_in_table[i].type == "checkbox") inputs_in_table[i].checked= true;
+    }
+}
+*/
+
 // This guy in 2012 makes some requests of programmers to not do inline functions because it makes it less reusable.
 https://adrianmoreno.com/2012/04/18/check-all-checkboxes-with-jquery-revisited.html
 
