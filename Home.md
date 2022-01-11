@@ -10,6 +10,9 @@ https://www.w3schools.com/jsref/prop_checkbox_checked.asp
 // This shows simple example of how to get Checkbox value and it Worked
 https://www.javascripttutorial.net/javascript-dom/javascript-checkbox/
 
+// This guy in 2012 makes some requests of programmers to not do inline functions because it makes it less reusable.
+https://adrianmoreno.com/2012/04/18/check-all-checkboxes-with-jquery-revisited.html
+
 https://www.w3schools.com/js/js_htmldom_nodelist.asp
 // const myNodeList = document.querySelectorAll("p");
 
