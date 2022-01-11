@@ -7,6 +7,9 @@ https://www.w3schools.com/tags/att_input_type_checkbox.asp
 https://www.w3schools.com/jsref/prop_checkbox_checked.asp
 // document.getElementById("myCheck").checked = true;
 
+// This shows simple example of how to get Checkbox value
+https://www.javascripttutorial.net/javascript-dom/javascript-checkbox/
+
 https://www.w3schools.com/js/js_htmldom_nodelist.asp
 // const myNodeList = document.querySelectorAll("p");
 
@@ -32,7 +35,10 @@ https://www.w3schools.com/jsref/met_document_getelementsbytagname.asp
   document.getElementById("demo").innerHTML = x[1].innerHTML;
 */
 
-Thinks learned:
+// how to use .gitignore
+https://newbedev.com/how-could-i-ignore-bin-and-obj-folders-from-git-repository
+
+Thinks I learned:
 // If use Form ID then you have to figure out which Input element you are using.
 toDoTextCell.innerHTML = document.getElementById("formToDoInput").elements[1].value ;
 
