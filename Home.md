@@ -13,6 +13,9 @@ https://www.javascripttutorial.net/javascript-dom/javascript-checkbox/
 // This guy in 2012 makes some requests of programmers to not do inline functions because it makes it less reusable.
 https://adrianmoreno.com/2012/04/18/check-all-checkboxes-with-jquery-revisited.html
 
+// This 2019 ASP article appears to show good example of difference between getElementsByTagName and getElementByID
+https://www.aspsnippets.com/Articles/Get-selected-checked-CheckBox-Row-values-of-HTML-Table-using-JavaScript.aspx
+
 https://www.w3schools.com/js/js_htmldom_nodelist.asp
 // const myNodeList = document.querySelectorAll("p");
 
