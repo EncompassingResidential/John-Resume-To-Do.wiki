@@ -15,7 +15,7 @@ https://stackoverflow.com/questions/1543017/javascript-check-all-checkboxes-in-a
 /*
 <table id="goofy">...</table>
 
-<a href="#" onclick="f(); return false;">Click me to check all boxes in table</a>
+// <a href="#" onclick="f(); return false;">Click me to check all boxes in table</a>
 
 // And JavaScript:
 
