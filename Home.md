@@ -7,7 +7,7 @@ https://www.w3schools.com/tags/att_input_type_checkbox.asp
 https://www.w3schools.com/jsref/prop_checkbox_checked.asp
 // document.getElementById("myCheck").checked = true;
 
-// This shows simple example of how to get Checkbox value
+// This shows simple example of how to get Checkbox value and it Worked
 https://www.javascripttutorial.net/javascript-dom/javascript-checkbox/
 
 https://www.w3schools.com/js/js_htmldom_nodelist.asp
