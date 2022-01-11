@@ -13,9 +13,9 @@ https://www.javascripttutorial.net/javascript-dom/javascript-checkbox/
 // This code gets the Checkbox value correctly, agggghhh
 https://stackoverflow.com/questions/1543017/javascript-check-all-checkboxes-in-a-table-asp-net
 /*
-<* table id="goofy">...</table>
+\<table id="goofy">...</table>
 
-<* a href="#" onclick="f(); return false;">Click me to check all boxes in table</a>
+\<a href="#" onclick="f(); return false;">Click me to check all boxes in table</a>
 
 // And JavaScript:
 
