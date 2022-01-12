@@ -1,6 +1,15 @@
 Welcome to the John-Resume-To-Do wiki!
 
-Got help from: 
+Tools used:
+https://github.com/EncompassingResidential/John-Resume-To-Do
+https://www.diffchecker.com/diff
+https://replit.com
+
+// how to use .gitignore
+https://newbedev.com/how-could-i-ignore-bin-and-obj-folders-from-git-repository
+
+
+Resources got help from: 
 https://www.w3docs.com/snippets/javascript/how-to-get-the-value-of-text-input-field-using-javascript.html
 https://www.w3schools.com/tags/att_input_type_checkbox.asp
 
@@ -58,9 +67,6 @@ https://www.w3schools.com/jsref/met_document_getelementsbytagname.asp
   var x = document.getElementsByTagName("LI");
   document.getElementById("demo").innerHTML = x[1].innerHTML;
 */
-
-// how to use .gitignore
-https://newbedev.com/how-could-i-ignore-bin-and-obj-folders-from-git-repository
 
 Thinks I learned:
 // If use Form ID then you have to figure out which Input element you are using.
