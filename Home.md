@@ -1,6 +1,6 @@
 Welcome to the John-Resume-To-Do wiki!
 
-Tools used:
+Tools used:<br>
 https://github.com/EncompassingResidential/John-Resume-To-Do<br>
 https://www.diffchecker.com/diff<br>
 https://replit.com
