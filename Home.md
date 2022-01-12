@@ -8,6 +8,13 @@ https://replit.com
 // how to use .gitignore
 https://newbedev.com/how-could-i-ignore-bin-and-obj-folders-from-git-repository
 
+// trying to find Event listener for checkbox
+https://stackoverflow.com/questions/12109811/javascript-pass-an-object-as-the-argument-to-a-onclick-function-inside-string
+
+// This one says how to attach a function to an Element dynamically.
+https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_onclick_addeventlistener
+// another way to attach event listener
+https://www.w3schools.com/jsref/met_element_addeventlistener.asp
 
 Resources got help from: 
 https://www.w3docs.com/snippets/javascript/how-to-get-the-value-of-text-input-field-using-javascript.html
