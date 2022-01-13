@@ -7,10 +7,15 @@ https://replit.com
 
 <h2>Resources got help from: </h2><br>
 
-// how to use .gitignore
+// how to use .gitignore <br>
 https://newbedev.com/how-could-i-ignore-bin-and-obj-folders-from-git-repository
 
-// trying to find Event listener for checkbox
+// SDMM Andy gave this WWW as a suggestion and that helped me do the proper checkbox Callback Event Listener format call <br>
+https://www.w3schools.com/jsref/met_element_addeventlistener.asp
+I called the function directly but it needed to be:
+
+
+// trying to find Event listener for checkbox <br>
 https://stackoverflow.com/questions/12109811/javascript-pass-an-object-as-the-argument-to-a-onclick-function-inside-string
 
 // This one says how to attach a function to an Element dynamically.<br>
@@ -20,6 +25,10 @@ https://www.w3schools.com/jsref/met_element_addeventlistener.asp<br>
 
 https://www.w3docs.com/snippets/javascript/how-to-get-the-value-of-text-input-field-using-javascript.html <br>
 https://www.w3schools.com/tags/att_input_type_checkbox.asp
+
+Slack SDMM client Scott said to try this site for Checkbox issue:
+https://www.technothirsty.com/getelementbyid-vs-getelementsbyname-vs-getelementsbytagname/
+
 
 // Finally found how to change text color (having a hard time finding strikethrough adding)<br>
 https://reactgo.com/change-text-color-javascript/
@@ -63,24 +72,24 @@ function f() {
 }
 */
 
-// This guy in 2012 makes some requests of programmers to not do inline functions because it makes it less reusable.
+// This guy in 2012 makes some requests of programmers to not do inline functions because it makes it less reusable. <br>
 https://adrianmoreno.com/2012/04/18/check-all-checkboxes-with-jquery-revisited.html
 
-// This 2019 ASP article appears to show good example of difference between getElementsByTagName and getElementByID
+// This 2019 ASP article appears to show good example of difference between getElementsByTagName and getElementByID <br>
 https://www.aspsnippets.com/Articles/Get-selected-checked-CheckBox-Row-values-of-HTML-Table-using-JavaScript.aspx
 
 https://www.w3schools.com/js/js_htmldom_nodelist.asp
-// const myNodeList = document.querySelectorAll("p");
+// const myNodeList = document.querySelectorAll("p"); <br>
 
 https://www.w3schools.com/jsref/met_document_getelementsbyclassname.asp
-// var x = document.getElementsByClassName("example");
+// var x = document.getElementsByClassName("example"); <br>
 
 https://www.w3schools.com/xml/dom_nodes_traverse.asp
 /*
 parser = new DOMParser();
 xmlDoc = parser.parseFromString(text,"text/xml");
 
-// documentElement always represents the root node
+// documentElement always represents the root node <br>
 x = xmlDoc.documentElement.childNodes;
 for (i = 0; i < x.length ;i++) {
     txt += x[i].nodeName + ": " + x[i].childNodes[0].nodeValue + "<br>";
@@ -95,7 +104,7 @@ https://www.w3schools.com/jsref/met_document_getelementsbytagname.asp
 */
 
 Thinks I learned:
-// If use Form ID then you have to figure out which Input element you are using.
+// If use Form ID then you have to figure out which Input element you are using. <br>
 toDoTextCell.innerHTML = document.getElementById("formToDoInput").elements[1].value ;
 
   // Didn't work for me 1/1/22
