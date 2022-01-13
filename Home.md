@@ -34,9 +34,9 @@ https://www.technothirsty.com/getelementbyid-vs-getelementsbyname-vs-getelements
 https://reactgo.com/change-text-color-javascript/
 
 // finally found strike through property<br>
-https://www.geeksforgeeks.org/how-to-remove-underline-from-link-using-javascript/
+https://www.geeksforgeeks.org/how-to-remove-underline-from-link-using-javascript/ <br>
 style.textDecoration = "line-through";
-// then found on w3<br>
+// then found on w3 <br>
 https://www.w3schools.com/jsref/prop_style_textdecoration.asp
 
 // this showed how to put strikethrough in the HTML<br>
