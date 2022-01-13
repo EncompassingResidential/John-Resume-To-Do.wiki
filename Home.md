@@ -23,13 +23,25 @@ https://www.w3schools.com/tags/att_input_type_checkbox.asp
 // Finally found how to change text color (having a hard time finding strikethrough adding)<br>
 https://reactgo.com/change-text-color-javascript/
 
-https://www.w3schools.com/jsref/prop_checkbox_checked.asp
-// document.getElementById("myCheck").checked = true;
+// finally found strike through property<br>
+https://www.geeksforgeeks.org/how-to-remove-underline-from-link-using-javascript/
+style.textDecoration = "line-through";
+// then found on w3<br>
+https://www.w3schools.com/jsref/prop_style_textdecoration.asp
 
-// This shows simple example of how to get Checkbox value and it Worked
+// this showed how to put strikethrough in the HTML<br>
+console.log("strike this code '" + toDoText.innerHTML.strike());
+toDoText.strike;
+
+object.style.textDecoration = "none|underline|overline|line-through|blink|initial|inherit"
+
+https://www.w3schools.com/jsref/prop_checkbox_checked.asp
+// document.getElementById("myCheck").checked = true;<br>
+
+// This shows simple example of how to get Checkbox value and it Worked<br>
 https://www.javascripttutorial.net/javascript-dom/javascript-checkbox/
 
-// This code gets the Checkbox value correctly, agggghhh
+// This code gets the Checkbox value correctly, agggghhh<br>
 https://stackoverflow.com/questions/1543017/javascript-check-all-checkboxes-in-a-table-asp-net
 
 /*
