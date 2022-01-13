@@ -16,7 +16,8 @@ https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_onclick_addeventlist
 // another way to attach event listener<br>
 https://www.w3schools.com/jsref/met_element_addeventlistener.asp<br>
 
-Resources got help from: <br>
+<h1>Resources got help from: </h1><br>
+
 https://www.w3docs.com/snippets/javascript/how-to-get-the-value-of-text-input-field-using-javascript.html <br>
 https://www.w3schools.com/tags/att_input_type_checkbox.asp
 
@@ -43,6 +44,9 @@ https://www.javascripttutorial.net/javascript-dom/javascript-checkbox/
 
 // This code gets the Checkbox value correctly, agggghhh<br>
 https://stackoverflow.com/questions/1543017/javascript-check-all-checkboxes-in-a-table-asp-net
+
+// Found checkbox didn't exist so had to test for existence <br>
+https://thisinterestsme.com/check-element-exists-javascript/
 
 /*
 \<table id="goofy">...\</table>
