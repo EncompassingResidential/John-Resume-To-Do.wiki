@@ -5,6 +5,8 @@ https://github.com/EncompassingResidential/John-Resume-To-Do<br>
 https://www.diffchecker.com/diff<br>
 https://replit.com
 
+<h2>Resources got help from: </h2><br>
+
 // how to use .gitignore
 https://newbedev.com/how-could-i-ignore-bin-and-obj-folders-from-git-repository
 
@@ -15,8 +17,6 @@ https://stackoverflow.com/questions/12109811/javascript-pass-an-object-as-the-ar
 https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_onclick_addeventlistener<br>
 // another way to attach event listener<br>
 https://www.w3schools.com/jsref/met_element_addeventlistener.asp<br>
-
-<h2>Resources got help from: </h2><br>
 
 https://www.w3docs.com/snippets/javascript/how-to-get-the-value-of-text-input-field-using-javascript.html <br>
 https://www.w3schools.com/tags/att_input_type_checkbox.asp
