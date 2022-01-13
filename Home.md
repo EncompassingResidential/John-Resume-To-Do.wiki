@@ -35,7 +35,7 @@ https://reactgo.com/change-text-color-javascript/
 
 // finally found strike through property<br>
 https://www.geeksforgeeks.org/how-to-remove-underline-from-link-using-javascript/ <br>
-style.textDecoration = "line-through";
+style.textDecoration = "line-through"; <br>
 // then found on w3 <br>
 https://www.w3schools.com/jsref/prop_style_textdecoration.asp
 
