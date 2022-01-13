@@ -26,7 +26,7 @@ https://www.w3schools.com/jsref/met_element_addeventlistener.asp<br>
 https://www.w3docs.com/snippets/javascript/how-to-get-the-value-of-text-input-field-using-javascript.html <br>
 https://www.w3schools.com/tags/att_input_type_checkbox.asp
 
-Slack SDMM client Scott said to try this site for Checkbox issue:
+Slack SDMM client Scott said to try this site for Checkbox issue: <br>
 https://www.technothirsty.com/getelementbyid-vs-getelementsbyname-vs-getelementsbytagname/
 
 
