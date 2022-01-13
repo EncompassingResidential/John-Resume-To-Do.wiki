@@ -1,6 +1,6 @@
-Welcome to the John-Resume-To-Do wiki!
+<h1>Welcome to the John-Resume-To-Do wiki!</h1>
 
-Tools used:<br>
+<h2>Tools used:</h2><br>
 https://github.com/EncompassingResidential/John-Resume-To-Do<br>
 https://www.diffchecker.com/diff<br>
 https://replit.com
@@ -16,7 +16,7 @@ https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_onclick_addeventlist
 // another way to attach event listener<br>
 https://www.w3schools.com/jsref/met_element_addeventlistener.asp<br>
 
-<h1>Resources got help from: </h1><br>
+<h2>Resources got help from: </h2><br>
 
 https://www.w3docs.com/snippets/javascript/how-to-get-the-value-of-text-input-field-using-javascript.html <br>
 https://www.w3schools.com/tags/att_input_type_checkbox.asp
