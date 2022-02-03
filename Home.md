@@ -116,3 +116,7 @@ toDoTextCell.innerHTML = document.getElementById("formToDoInput").elements[1].va
     alert(document.getElementById('displayResumeItems').title);
   }​
 */
+
+<H2>Bugs to fix</H2>
+- When a row/item delete button is pressed, it clears all the other check boxes in HTML but doesn't reset the Array to have false checkbox status.
+  I think it should not clear the other check boxes and therefore leave array check status to be what it was.
