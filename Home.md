@@ -120,3 +120,5 @@ toDoTextCell.innerHTML = document.getElementById("formToDoInput").elements[1].va
 <H2>Bugs to fix</H2>
 - When a row/item delete button is pressed, it clears all the other check boxes in HTML but doesn't reset the Array to have false checkbox status.
   I think it should not clear the other check boxes and therefore leave array check status to be what it was.
+  : test A - The 1st row added by user, then the initial demonstration row is removed.  In future checkbox toggles this 1st row check status starts reversing the HTML checkbox status VS the dataArray todoItems checked status.
+  : test B - the 2nd and 3rd added rows seem to toggle HTML VS data array just fine.  In a new browser instance after the local storage is accessed, the toggle status of HTML VS data array seems to start reversing.
